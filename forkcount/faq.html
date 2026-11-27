@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Forkcount — FAQ</title>
+<title>Forktally — FAQ</title>
 <style>
   body { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1d1d1f; }
   h1 { font-size: 1.7rem; margin-bottom: 0.2rem; }
@@ -21,14 +21,14 @@
 </head>
 <body>
 
-<h1>Forkcount — FAQ</h1>
+<h1>Forktally — FAQ</h1>
 <p class="meta">Common questions about the app. Can't find yours? Email
 <a href="mailto:optimnetlab@gmail.com">optimnetlab@gmail.com</a>.</p>
 
-<h2>What is Forkcount?</h2>
-<p>Forkcount tracks how often you eat out (restaurants, delivery, takeout) and what it costs you,
-so you can eat out less and cook more. You log a meal in two taps, set a monthly cap, and watch
-your cooked-at-home streak grow. Everything works offline, with no account.</p>
+<h2>What is Forktally?</h2>
+<p>Forktally tracks how often you eat out (delivery, dine-in, lunches, coffee runs) and what it
+costs you, so you can eat out less and cook more. You log a meal in two taps, set a monthly cap,
+and see how far under your old pace you are. Everything works offline, with no account.</p>
 
 <h2>Where is my data stored? Do I need an account?</h2>
 <p>No account, ever. All your logs live in a local database on your phone. Nothing you log is
@@ -37,26 +37,59 @@ survives a reinstall or a new phone. Details are in the
 <a href="privacy.html">privacy policy</a>.</p>
 
 <h2>I forgot to log yesterday. Can I fix it?</h2>
-<p>Yes. If yesterday is empty, Today shows a "Nothing logged yesterday" card with one-tap options.
-For any older day, open <strong>History</strong> and tap the day — you can add an ate-out or
-cooked entry, edit a meal's type or cost, or delete a mistaken log.</p>
+<p>Yes. If yesterday is empty, Today shows a card with one-tap options. For any older day, open
+<strong>History</strong> and tap the day. You can add an ate-out or cooked entry, edit a meal's
+type or cost, or delete a mistaken log.</p>
 
-<h2>How do streaks work? What's a streak freeze?</h2>
-<p>Your streak counts consecutive days without eating out. Everyone gets <strong>one streak
-freeze per month</strong>: a single missed or unlogged day won't break your streak — it shows as
-an outlined day on the calendar. Plus members can enable up to <strong>three freezes per
-month</strong> in Settings. A day you actually ate out always counts; freezes never cover
-those.</p>
+<h2>How do streaks work?</h2>
+<p>There are two. Your <strong>logging streak</strong> is the main one: it grows every day you
+log a meal, whether you cooked or ate out. Logging honestly is the habit, so a night out never
+breaks it. Your <strong>home-cooked streak</strong> sits next to it and counts days in a row
+that you cooked and did not eat out. Checking off a habit on its own does not count as a log
+for either streak.</p>
+
+<h2>What's a streak freeze?</h2>
+<p>Everyone gets <strong>one streak freeze per month</strong>: a single day with nothing logged
+won't break your streaks. It shows as an outlined day on the calendar, and Today tells you when
+a freeze was used. If the missed day was yesterday you can still log it, which gives the freeze
+back. Plus members can enable up to <strong>three freezes per month</strong> in Settings. A day
+you ate out always ends the home-cooked streak; freezes never cover that.</p>
+
+<h2>What is "less than your old pace"?</h2>
+<p>During setup Forktally asks how often you ate out in a typical week. Once you have a few
+logged days, Today shows how far under that pace you are this month, in meals or in money
+depending on your focus. The estimate is deliberately cautious: it only applies your old pace
+to days you actually logged, it prices meals at your own average once you have entered a few
+costs (and at $20 before that), and it stays hidden until you are at least one whole meal
+ahead. You can change or clear the answer in <em>Settings → Old pace</em>. It never leaves
+your phone.</p>
+
+<h2>What is the monthly recap card?</h2>
+<p>In <strong>History</strong>, tap the recap button under the month's totals. You get a card
+with your home-cooked days, meals out, longest logging streak and a dot calendar of the month,
+plus a line about what you saved if you have set an old pace. The card never shows what you
+spent. Tap <strong>Share</strong> to send it as an image through any app you like. The image
+is made on your phone and only goes where you send it.</p>
 
 <h2>Why are older days in History greyed out?</h2>
-<p>The free app shows your last 4 weeks of history. Older logs are never deleted — they're
-stored on your device and included in CSV exports — but viewing them in the calendar is part of
-<strong>Forkcount Plus</strong>.</p>
+<p>The free app shows your last 4 weeks of history. Older logs are never deleted. They stay on
+your device and are included in CSV exports, but viewing them in the calendar is part of
+<strong>Forktally Plus</strong>.</p>
+
+<h2>What are pattern insights?</h2>
+<p>After a couple of weeks of logs, <em>History → Pattern insights</em> shows what your last 8
+weeks say: the day you eat out most, where the money goes, your average meal, your yearly pace
+and more. Everyone sees the first insight. The rest are part of Plus.</p>
 
 <h2>What does Plus include?</h2>
-<p>Unlimited history, extra streak freezes, themes, and a second home-screen widget. It's a
-subscription managed entirely through Google Play — cancel any time from
-<em>Settings → Manage subscription</em>, or in the Play Store under Subscriptions.</p>
+<p>Full history beyond 4 weeks, every pattern insight, the large home-screen widget, up to three
+streak freezes a month, and themes. Logging, your cap, both streaks, check-ins, the weekly
+summary, the recap card, the standard widget, backup and export stay free.</p>
+<p>Plus is sold through Google Play as a yearly plan with a 7-day free trial, a monthly plan, or
+a one-time lifetime purchase. Subscriptions renew until cancelled. Cancel any time from
+<em>Settings → Manage subscription</em>, or in the Play Store under Subscriptions. If you cancel
+during the trial you are not charged. Lifetime is paid once and has nothing to cancel. See the
+<a href="terms.html">terms of service</a>.</p>
 
 <h2>Can I get my data out? Can I bring data in?</h2>
 <p>Both. <em>Settings → Export to CSV</em> saves your complete history (including anything beyond
@@ -65,9 +98,22 @@ format back, and skips entries that are already present, so importing twice neve
 duplicates.</p>
 
 <h2>What does the evening check-in notification do?</h2>
-<p>If you haven't logged anything by your check-in time, Forkcount asks "Did you eat out today?"
-You can answer right from the notification — "Yes" opens the log sheet, "No, I cooked" logs a
-cooked day. You can change the time or turn it off in Settings.</p>
+<p>If you haven't logged anything by your check-in time, Forktally asks "Eat out today?" You
+can answer right from the notification: "Yes" opens the log sheet, "No, I cooked" logs a cooked
+day, and "Skip" dismisses it. When it has something useful to add, the notification also
+mentions the streak tonight's log would reach or how much room is left in your cap. You can
+change the time or turn it off in Settings.</p>
+
+<h2>What other notifications does the app send?</h2>
+<p>Only ones you can switch off individually in Settings: a heads-up at 80% of your cap and when
+you reach it, a one-line weekly summary on Sunday evening, a one-line monthly recap on the 1st,
+and a reminder for any habit you gave one. Nothing promotional, ever.</p>
+
+<h2>How do I add the widget?</h2>
+<p>After your first log, Forktally offers to add it for you. You can also long-press your home
+screen, tap <strong>Widgets</strong> and pick Forktally. The standard widget shows today's
+status, this month's number and a bar for your cap, with one-tap logging. The large widget adds
+your streak and the last 7 days, and is part of Plus.</p>
 
 <h2>Does the app convert currencies?</h2>
 <p>No. The currency setting only changes the symbol shown next to amounts. Costs are stored as
@@ -77,8 +123,12 @@ the numbers you enter, so switching currency doesn't change any values.</p>
 <p>Android batches widget updates to save battery, so a change can take a moment. Logging from
 the widget itself updates it immediately.</p>
 
+<h2>Which habits can I track?</h2>
+<p>No-spend day, Pack lunch, Cook dinner and Skip delivery. Add them from Today, check them off
+with a tap, and give each an optional reminder. They show up on your calendar.</p>
+
 <h2>Something's broken, or I have an idea</h2>
-<p>Email <a href="mailto:optimnetlab@gmail.com">optimnetlab@gmail.com</a> — or use
+<p>Email <a href="mailto:optimnetlab@gmail.com">optimnetlab@gmail.com</a>, or use
 <em>Settings → Help &amp; feedback</em> inside the app. Bug reports with the rough time it
 happened are the most useful.</p>
 
